@@ -1,4 +1,25 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+case_id,validation_status,validation_message
+CASE-0001,Valid,All required fields are present
+CASE-0002,Valid,All required fields are present
+CASE-0003,Valid,All required fields are present
+CASE-0004,Valid,All required fields are present
+CASE-0005,Valid,All required fields are present
+CASE-0006,Valid,All required fields are present
+CASE-0007,Valid,All required fields are present
+CASE-0008,Valid,All required fields are present
+CASE-0009,Valid,All required fields are present
+CASE-0010,Valid,All required fields are present
+CASE-0011,Valid,All required fields are present
+CASE-0012,Valid,All required fields are present
+CASE-0013,Valid,All required fields are present
+CASE-0014,Valid,All required fields are present
+CASE-0015,Valid,All required fields are present
+CASE-0016,Valid,All required fields are present
+CASE-0017,Valid,All required fields are present
+CASE-0018,Valid,All required fields are present
+CASE-0019,Valid,All required fields are present
+CASE-0020,Valid,All required fields are present
+CASE-0021,Valid,All required fields are present
+CASE-0022,Valid,All required fields are present
+CASE-0023,Valid,All required fields are present
+CASE-0024,Valid,All required fields are present
